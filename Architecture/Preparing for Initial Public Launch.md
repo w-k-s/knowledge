@@ -59,4 +59,3 @@ A public launch that goes well should have the following characteristics:
 
 - The team should use the app from day 1.
 - Get the app deployed and get your team to use it.
-- This is usually easy if the app is say a game or a shopping app but not so much if it's a government or a banking app. Let users have a bit of fun with it e.g if its a banking or government app, let your team add some easter eggs or add some funny data to keep it interesting. Of course, there need to be rules.
